@@ -2,19 +2,21 @@
 
 A JavaScript client, TypeScript declarations and command-line reader for Altss's public catalogs, JSON Schemas, Markdown documents and bounded published profile summaries. Requires Node.js 22 or newer. There are no runtime dependencies, installation scripts, account tokens or telemetry.
 
-These are public descriptions and documents. The client does not provide subscription records, execute research tasks, submit listings or handle payments. Documentation MCP is a separate service at https://docs.altss.com/mcp.
+To read and cite a published organization profile in an AI assistant, connect to [Public Profiles MCP](https://altss.com/developers). For questions about using Altss, search the [Documentation MCP](https://docs.altss.com/mcp).
 
-## Install from the public GitHub release
+To research family offices or institutional investors with a subscription, use the [Intelligence application](https://altss.com/intelligence). For a paid result in an agent workflow, check the [Console capability catalog](https://console.altss.com/capabilities) for the operation's coverage, inputs and price, then follow the [Console connection guide](https://console.altss.com/connect). The public client uses anonymous requests and takes no credentials.
+
+## Install the JavaScript SDK and CLI
 
 ```sh
-npm install github:Altssdata/public-client#v0.2.0
+npm install --save-exact altss-public-client@0.2.0
 npx altss-public catalog data
 npx altss-public schema company
 npx altss-public document pricing
 npx altss-public resources
 ```
 
-This is a GitHub source installation. It does not require or imply an npm registry listing. Pin the tag or an audited full commit when installing. No global installation is required.
+The [npm release](https://www.npmjs.com/package/altss-public-client/v/0.2.0) includes the SDK and the `altss-public` command. For a GitHub source installation, use `npm install github:Altssdata/public-client#v0.2.0`.
 
 ## JavaScript / TypeScript
 
